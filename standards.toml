@@ -4,7 +4,7 @@ tier = "production"
 project = "capoeira-website"
 
 [extends]
-registry = "github:chrismlittle123/standards@standards-v7.1.0"
+registry = "github:chrismlittle123/standards@standards-v8.0.0"
 ruleset = "typescript-production"
 
 # Not a React template: it is Astro with no React and no .tsx, so React's
@@ -16,3 +16,13 @@ ruleset = "typescript-production"
 # The source conform samples to audit the pinned ESLint rules against.
 [code.linting.eslint]
 files = ["src/**/*.ts", "scripts/**/*.ts"]
+
+# The template's four, and the site's content: its songs are Markdown.
+[process.docs]
+allowlist = [
+  "README.md",
+  "CLAUDE.md",
+  "AGENTS.md",
+  "CHANGELOG.md",
+  "src/content/**",
+]
