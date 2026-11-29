@@ -4,7 +4,7 @@ tier = "production"
 project = "capoeira-website"
 
 [extends]
-registry = "github:chrismlittle123/standards@standards-v7.0.0"
+registry = "github:chrismlittle123/standards@standards-v7.1.0"
 ruleset = "typescript-production"
 
 # Not a React template: it is Astro with no React and no .tsx, so React's
